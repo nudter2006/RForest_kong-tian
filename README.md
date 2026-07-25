@@ -1,4 +1,7 @@
 # 空天与力学 学习资源
+
+> 🌲 主仓库 · [资源森林 RForest（GitHub）](https://github.com/geekChen01/Resources-Forest) ｜ [Gitee 镜像](https://gitee.com/OpenSourceWalker/Resources-Forest)
+
 BY 21 带吴钩 
 ## 资源内容
 ```
